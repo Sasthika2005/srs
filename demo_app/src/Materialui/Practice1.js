@@ -1,0 +1,14 @@
+import * as React from 'react';
+import Stack from '@mui/material/Stack';
+import Button from '@mui/material/Button';
+
+export default function Practice1() {
+  return (
+    <Stack spacing={2} direction="row">
+      <Button variant="text">Text</Button>
+      <Button variant="contained" color="success" size="large">Contained</Button>
+     
+      <Button variant="outlined">Outlined</Button>
+    </Stack>
+  );
+}
